@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306121120606",
+    "project_id": "easyledger-6e069",
+    "storage_bucket": "easyledger-6e069.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306121120606:android:0f14232e8f945577450dcf",
+        "android_client_info": {
+          "package_name": "com.example.finsync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDVULmv6yFT6EJvZPoleb6g6OTowEfOCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
